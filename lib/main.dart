@@ -36,8 +36,8 @@ class _PaginaPrincipalState extends State<PaginaPrincipal> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text("um APP ai"),
-        backgroundColor: Colors.blue,
+        title: const Text("um APP ai----------------------Pietro esteve aqui"),
+        backgroundColor: const Color.fromARGB(255, 95, 0, 0),
       ),
       body: Center(
         child: Column(
